@@ -4,17 +4,13 @@
 
 Better method of registering commands
 
+##Responses
+
 ##Wiki
 
 Message limit responses
 
 Case insensitivity or retry with caps on first
-
-##User
-
-Tea calls
-
-Location
 
 ##Karma
 
@@ -30,4 +26,8 @@ Benevolent/Malevolent (Most ++es or --es)
 
 ##Calc
 
-## Wolfram Alpha
+##Wolfram Alpha
+
+##ety
+
+##ud
