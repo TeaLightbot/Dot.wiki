@@ -4,6 +4,10 @@
 
 Better method of registering commands
 
+##FeatureRequest
+
+##BugReport
+
 ##Responses
 
 ##Wiki
